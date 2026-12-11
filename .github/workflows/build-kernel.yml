@@ -1,3 +1,4 @@
+name: Build Kernel POCO F1
 on:
 
   workflow_call:
